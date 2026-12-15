@@ -14,3 +14,5 @@
 * Other documentation
   * [CANAL specification](https://grodansparadis.github.io/vscp-doc-canal)
   * [VSCP specification](https://grodansparadis.github.io/vscp-doc-spec)
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/vscpl1drv-template/releases/download/docs-latest/vscpl1drv-template.pdf)
