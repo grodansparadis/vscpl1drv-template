@@ -8,6 +8,8 @@
 [![Windows](https://github.com/grodansparadis/vscpl1drv-template/actions/workflows/build-windows.yml/badge.svg?branch=master)](https://github.com/grodansparadis/vscpl1drv-template/actions/workflows/build-windows.yml?query=branch%3Amaster+is%3Asuccess)
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
+**Documentation:** <https://grodansparadis.github.io/vscpl1drv-template/>
+
 The starting point for a new VSCP Level I driver — a
 [CANAL](https://grodansparadis.github.io/vscp-doc-canal) driver that hosts
 such as the VSCP daemon, VSCP Works, vscp-cli and the VSCP simulator load to
